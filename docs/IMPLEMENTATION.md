@@ -1,4 +1,4 @@
-# Implementation roadmap v0.2 — 2026-12-13
+# Implementation roadmap v0.3 — 2026-12-13
 Status: planning only. Source registry in README and DATA-HUB PR #2. Prior research is candidate discovery, not exhaustive or runtime verified.
 ## Deliverables and gates
 P0-A: inventory COMMONS and DATA-HUB; inspect five upstream repositories in README at pinned SHA; record license, dependencies, security, maintenance, API compatibility, reusable paths, rejection reasons. Discover official Onbid search/code APIs and latest specs, court permitted access, official data portal and local government sources. Produce source registry with URL, endpoint, auth, quota, terms, schema, freshness, test status. No installation until license/security checks.
@@ -14,3 +14,7 @@ Unit: normalization, stage mapping, price math, unknown handling, dedupe. Integr
 Source registry, requirements, architecture/ERD/API schema, UI wireframes and responsive prototype, collector adapters, migrations, tests/fixtures, security checklist, deployment/runbook, changelog, handoff. Keep one authoritative artifact per topic; extend this file until splitting is justified.
 ## Execution
 Parallel lanes A source audit, B DATA-HUB contract/fixtures, C auction UI mock data clearly labeled, D redevelopment source discovery. Integrate B/C after contract agreement. Prefer existing stack; if absent propose Python/FastAPI + PostgreSQL/PostGIS and responsive web UI; choose after audit. No paid infrastructure without approval. Report PRs, tests, pending credentials and next action.
+## P0-F — existing website artifacts before new UI
+Canonical repository https://github.com/similefor/web-studio (formerly Rea). Main SHA adac07946f65f9d981036f252e6099f0bf64da6b and six other branch path inventories inspected; no clearly named auction clone found. Inspect HTML contents, history, local worktrees, biz-agent and llm-wiki with authorized access. Record exact path/SHA, screenshots, license and feature gaps; reuse authorized components only. Compare court auction, Onbid, 지지옥션, 굿옥션, 경매마당, 탱크옥션, 부동산플래닛, 밸류맵, 디스코, 네이버 부동산. No paid content copying or access bypass. UI lane must complete artifact audit before implementation; other lanes proceed independently. Produce feature matrix, responsive wireframes, reuse decision and test evidence. If artifact absent, report search scope and build original UI.
+## Codex entry
+Select auction as primary workspace; authorize web-studio, DATA-HUB, COMMONS, biz-agent, llm-wiki as needed. Fetch main and open PRs #1 (auction) and #2 (DATA-HUB); independently review before merge. Continue fixture-based development if API keys unavailable. Report actual test and merge status.
