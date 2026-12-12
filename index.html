@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUCTION · 매물 탐색</title><link rel="stylesheet" href="style.css">
+<header><b>◩ AUCTION</b><span>통합 매물 탐색</span><small id="status" role="status">연결 중…</small></header>
+<main>
+<form id="filters">
+<input id="query" type="search" placeholder="주소 · 물건번호" aria-label="주소 또는 물건번호">
+<label>상한 <input id="price" type="number" min="0" step="any" value="10000"> 만원</label>
+<label><input id="only" type="checkbox"> ★ 관심</label>
+<button id="reset" type="reset">↺ 초기화</button>
+<details open><summary>거래 방식</summary><div id="source"></div></details>
+<details open><summary>지역 코드 · 유형</summary><div id="region_code"></div><div id="property_type"></div></details>
+<details open><summary>재개발 단계</summary><div id="stage"></div><button type="button" id="all">전 단계</button></details>
+<details><summary>상세 조건</summary>
+<label>최소 지분 ㎡ <input id="share" type="number" min="0" step="any"></label>
+<label>최소 유찰 <input id="failed" type="number" min="0"></label>
+<label>기일 시작 <input id="date" type="date"></label></details>
+</form>
+<section><nav><strong id="count" aria-live="polite"></strong>
+<button data-mode="card">▦ 카드</button><button data-mode="table">☷ 표</button><button data-mode="map">⌖ 지도</button></nav>
+<div id="results"></div></section></main>
+<footer><span id="changes" role="status"></span><label><input id="auto" type="checkbox"> 자동 조회 (5분)</label><button id="reload">↻ 전체 조회</button></footer>
+<dialog id="detail"><nav><button id="watch"></button><button id="refresh">↻ 개별 조회</button><button id="close">닫기 ×</button></nav>
+<article></article><div id="investment"></div></dialog>
+<script src="investment.js"></script><script src="explorer.js"></script></html>

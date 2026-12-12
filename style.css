@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f8;color:#162f42;font:15px/1.55 system-ui,sans-serif}
+header,nav,footer,form,label,form div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer{padding:12px 4vw;background:#112d40;color:white;gap:16px}
+header b{color:#71e4cd;letter-spacing:2px}
+small,strong,footer span{margin-right:auto}
+header small{margin-left:auto;margin-right:0}
+main{max-width:1440px;margin:auto;display:grid;grid-template-columns:274px minmax(0,1fr);align-items:start;padding:24px 4vw 110px;gap:24px}
+form,.item,dialog,table,#map{border:1px solid #dae2e7;background:white;border-radius:14px;padding:16px}
+form>*,details,#query{width:100%}
+form>label{width:auto}
+form button{width:auto}
+form label{font-size:14px}
+form details+details,article{border-top:1px solid #dde6ec}
+summary{font-weight:650;cursor:pointer;padding:9px 0}
+input,button{font:inherit;color:inherit;accent-color:#087965}
+input:not([type=checkbox]),button{border:1px solid #cdd8df;border-radius:8px;padding:7px;background:white;color:#163848;min-height:38px}
+input[type=number]{width:96px}
+button{cursor:pointer;padding:7px 12px}
+button:hover,.item:hover{border-color:#128573;background:#eefbf7}
+button[aria-pressed=true],#reload{background:#087363;color:white;border-color:transparent}
+form div label{background:#eff4f7;border-radius:6px;padding:5px;gap:2px}
+form div{gap:4px;margin-bottom:6px}
+nav{margin-bottom:14px}
+#results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:12px}
+.item{text-align:left;overflow-wrap:anywhere;display:grid;gap:8px}
+.item b{font-size:22px;letter-spacing:-.8px}
+.item small,article b,a{color:#006e60}
+.item span{color:#546776;font-size:14px}
+.wide,#map{grid-column:1/-1;overflow:auto}
+table{border-spacing:0;width:100%;white-space:nowrap;text-align:left}
+td,th{padding:8px;border-bottom:1px solid #e6edf0}
+#map{text-align:center;background:#e1eef5}
+svg{max-height:52vh;width:100%}
+path{fill:white;stroke:#92aebb}
+circle{fill:#087363;stroke:white;stroke-width:2;cursor:pointer}
+circle:hover,circle:focus{fill:#dc5622}
+footer{position:fixed;bottom:0;width:100%;font-size:14px;gap:8px}
+dialog{width:min(640px,96vw);max-height:90dvh;color:inherit;overflow-wrap:anywhere}
+dialog::backdrop{background:#0e253b80}
+dialog nav{position:sticky;top:-16px;background:white;padding:10px 0}
+#close{margin-left:auto}
+.invest-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:8px}
+.investment input[type=number]{width:100%}
+@media(max-width:740px){main{display:block;padding:12px 12px 136px}form{margin-bottom:14px;padding:12px}form details{width:100%}nav{gap:4px}button{padding:7px 9px}header{gap:8px}footer span:empty{display:none}}
+input[type=file]{max-width:100%} .investment label{min-width:0}
